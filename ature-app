@@ -1,0 +1,21 @@
+<script>start("/Users/andrew/furniture-matcher/ature-app/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("1","1",1,128,"128 B",1763748248,"11/22/25, 2:04:08 AM");</script>
+<script>addRow("dist","dist",1,160,"160 B",1763745067,"11/22/25, 1:11:07 AM");</script>
+<script>addRow("node_modules","node_modules",1,6272,"6.1 kB",1763741577,"11/22/25, 12:12:57 AM");</script>
+<script>addRow("public","public",1,96,"96 B",1763707051,"11/21/25, 2:37:31 PM");</script>
+<script>addRow("src","src",1,224,"224 B",1763707051,"11/21/25, 2:37:31 PM");</script>
+<script>addRow(".DS_Store",".DS_Store",0,8196,"8.0 kB",1763748263,"11/22/25, 2:04:23 AM");</script>
+<script>addRow(".gitignore",".gitignore",0,253,"253 B",1763707051,"11/21/25, 2:37:31 PM");</script>
+<script>addRow(".vercelignore",".vercelignore",0,38,"38 B",1763745093,"11/22/25, 1:11:33 AM");</script>
+<script>addRow("deploy.sh","deploy.sh",0,876,"876 B",1763745093,"11/22/25, 1:11:33 AM");</script>
+<script>addRow("DEPLOYMENT.md","DEPLOYMENT.md",0,4463,"4.4 kB",1763748776,"11/22/25, 2:12:56 AM");</script>
+<script>addRow("eslint.config.js","eslint.config.js",0,758,"758 B",1763707051,"11/21/25, 2:37:31 PM");</script>
+<script>addRow("index.html","index.html",0,796,"796 B",1763746296,"11/22/25, 1:31:36 AM");</script>
+<script>addRow("package-lock.json","package-lock.json",0,135853,"133 kB",1763741595,"11/22/25, 12:13:15 AM");</script>
+<script>addRow("package.json","package.json",0,764,"764 B",1763741592,"11/22/25, 12:13:12 AM");</script>
+<script>addRow("postcss.config.js","postcss.config.js",0,80,"80 B",1763707143,"11/21/25, 2:39:03 PM");</script>
+<script>addRow("README.md","README.md",0,1157,"1.1 kB",1763707051,"11/21/25, 2:37:31 PM");</script>
+<script>addRow("tailwind.config.js","tailwind.config.js",0,183,"183 B",1763707225,"11/21/25, 2:40:25 PM");</script>
+<script>addRow("vercel.json","vercel.json",0,468,"468 B",1763750065,"11/22/25, 2:34:25 AM");</script>
+<script>addRow("vite.config.js","vite.config.js",0,304,"304 B",1763745093,"11/22/25, 1:11:33 AM");</script>
